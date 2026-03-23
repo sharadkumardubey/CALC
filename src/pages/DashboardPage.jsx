@@ -1,8 +1,6 @@
 import { motion } from 'framer-motion'
 import {
-  BarChart,
   Bar,
-  LineChart,
   Line,
   XAxis,
   YAxis,
@@ -10,8 +8,6 @@ import {
   Tooltip,
   ResponsiveContainer,
   ComposedChart,
-  Area,
-  AreaChart,
 } from 'recharts'
 
 const stats = [
